@@ -18,6 +18,7 @@ Arcanic provides lightweight, zero-dependency libraries that implement modern ar
 |---|---|---|
 | [`Arcanic.Mediator`](https://github.com/arcanic-kit/Mediator) | ✅ Available | Mediator pattern with CQRS — decouple your in-process messaging |
 | [`Arcanic.Result`](https://github.com/arcanic-kit/Result) | ✅ Available | Functional Result pattern — replace exceptions with explicit error handling |
+| [`Arcanic.FluentValidation`](https://github.com/arcanic-kit/FluentValidation) | ✅ Available | Strongly-typed, fluent validation rules — same API as FluentValidation, with DI registration and test helpers |
 | `Arcanic.Repository` | 🚧 Coming Soon | Generic repository abstractions for clean data access |
 | `Arcanic.MinimalApi` | 🚧 Coming Soon | Structured, testable Minimal API extensions |
 
@@ -36,7 +37,7 @@ Arcanic provides lightweight, zero-dependency libraries that implement modern ar
 
 ## 🌐 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sébastien%20Bernier-blue?logo=linkedin&&style=for-the-badge)](https://www.linkedin.com/in/sébastien-bernier-8812b5127)
-[![Website](https://img.shields.io/badge/Website-sebastienbernier.tech-informational?logo=globe&&style=for-the-badge)](http://sebastienbernier.tech)
-[![GitHub Org](https://img.shields.io/badge/GitHub-arcanic--kit-181717?logo=github&&style=for-the-badge)](https://github.com/arcanic-kit)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sébastien%20Bernier-6B3FA0?logo=linkedin&logoColor=white&labelColor=221825&style=for-the-badge)](https://www.linkedin.com/in/sébastien-bernier-8812b5127)
+[![Website](https://img.shields.io/badge/Website-sebastienbernier.tech-8258E0?logo=globe&logoColor=white&labelColor=221825&style=for-the-badge)](http://sebastienbernier.tech)
+[![GitHub Org](https://img.shields.io/badge/GitHub-arcanic--kit-9B45D6?logo=github&logoColor=white&labelColor=221825&style=for-the-badge)](https://github.com/arcanic-kit)
 
