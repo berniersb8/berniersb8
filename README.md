@@ -20,7 +20,7 @@ Arcanic provides lightweight, zero-dependency libraries that implement modern ar
 | [`Arcanic.Result`](https://github.com/arcanic-kit/Result) | ✅ Available | Functional Result pattern — replace exceptions with explicit error handling |
 | [`Arcanic.FluentValidation`](https://github.com/arcanic-kit/FluentValidation) | ✅ Available | Strongly-typed, fluent validation rules — same API as FluentValidation, with DI registration and test helpers |
 | `Arcanic.Repository` | 🚧 Coming Soon | Generic repository abstractions for clean data access |
-| `Arcanic.MinimalApi` | 🚧 Coming Soon | Structured, testable Minimal API extensions |
+| `Arcanic.Endpoints` | 🚧 Coming Soon | REPR pattern for Minimal APIs — one testable class per endpoint |
 
 ---
 
